@@ -2655,6 +2655,14 @@
       "rate": 32.987,
       "change": null,
       "change_pct": null
+    },
+    {
+      "ts": "2026-12-30T09:01:10.904979+00:00",
+      "price": 11926.0,
+      "price_twd": 394751,
+      "rate": 33.1,
+      "change": -20.0,
+      "change_pct": -0.17
     }
   ],
   "aluminum": [
@@ -5313,6 +5321,14 @@
       "rate": 32.987,
       "change": null,
       "change_pct": null
+    },
+    {
+      "ts": "2026-12-30T09:01:10.904979+00:00",
+      "price": 2560.0,
+      "price_twd": 84736,
+      "rate": 33.1,
+      "change": -97.0,
+      "change_pct": -3.65
     }
   ],
   "nickel": [
